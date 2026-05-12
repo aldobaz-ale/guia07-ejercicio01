@@ -3,16 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Sistema Web - Evolución</title>
+    <title>Mi Sistema Web - Evolución Final</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Bienvenido a mi Página Web Mejorada</h1>
+    <div class="container" id="mainContainer">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h1>Bienvenido a mi Página Web Mejorada</h1>
+            <button id="temaBtn" style="background: #333; padding: 5px 10px; font-size: 0.8rem;">🌙 Modo Oscuro</button>
+        </div>
         <p>Ingrese su nombre:</p>
         <input type="text" id="nombre" placeholder="Escribe tu nombre">
         <button onclick="saludar()">Saludar</button>
         <p id="resultado"></p>
+        <div style="margin-top: 20px;">
+            <p>📊 Saludos realizados: <span id="contador">0</span></p>
+            <button id="reiniciarBtn" style="background: #ff9800;">Reiniciar Contador</button>
+        </div>
     </div>
     <script src="script.js"></script>
 </body>
